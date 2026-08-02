@@ -1,3 +1,4 @@
+
 # Sustainable Manager Suite
 
 This project represents a multi-stage development effort to create a robust sustainability tracking tool, evolving from a terminal-based utility to a full-featured graphical application.
