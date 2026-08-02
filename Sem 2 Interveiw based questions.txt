@@ -1,0 +1,40 @@
+Project Interview Guide: Sustainable Manager Suite
+1. Technical Perspective: Dart and Flutter
+Question: Why did you choose SharedPreferences over a local JSON file in Semester 2?
+
+Answer: SharedPreferences offers better cross-platform compatibility, especially for web and mobile. It handles the serialization of small data sets more efficiently than manual file I/O operations used in the CLI version.
+
+Question: Can you explain how you handled State Management in the Flutter app?
+
+Answer: I used a state-driven approach where the UI reacts to data changes. For instance, when a user logs an entry, the state updates the Pie Chart and Progress Bar in real-time.
+
+Question: How did you ensure the PDF generation was accurate?
+
+Answer: I used coordinate-based layouts and table widgets from the PDF library to ensure that regardless of the number of entries, the data stayed within the document boundaries and remained legible.
+
+2. Software Engineering Perspective: The Migration
+Question: What was the biggest challenge in migrating the logic from CLI to GUI?
+
+Answer: The biggest challenge was decoupling the logic from the terminal-specific print statements and making it "reactive" so it could be displayed visually in charts.
+
+Question: How did you handle data validation differently in the GUI version?
+
+Answer: In the CLI, I used terminal loops. In Flutter, I used Form Key validation and Input Formatters to prevent invalid data from even reaching the processing logic.
+
+3. UX and Sustainability Perspective
+Question: How does the "Green Warrior Badge" improve user engagement?
+
+Answer: It introduces gamification. By setting a threshold (e.g., 20kg), the system provides positive reinforcement, which is more effective for behavior change than simple data logging.
+
+Question: How do the mitigation tips work?
+
+Answer: The app checks the input against user-defined limits. If an entry exceeds the limit, it triggers a conditional UI element that suggests specific actions to reduce that specific carbon footprint.
+
+4. Behavioral Perspective
+Question: What would you do differently if you had a third semester for this project?
+
+Answer: I would implement a backend like Firebase to allow for user accounts and community leaderboards to further drive the sustainability goals.
+
+Question: Tell me about a bug you encountered and how you solved it.
+
+Answer: During PDF generation, I encountered an issue where long lists would overflow the page. I solved this by implementing a multi-page wrapping logic within the PDF widget builder.

@@ -1,0 +1,19 @@
+sustainable_manager/
+├── .dart_tool/                  # Internal Dart/Flutter dependencies
+├── android/                     # Android specific configuration
+├── ios/                         # iOS specific configuration
+├── web/                         # Web specific configuration
+├── assets/                      # App icons and local images
+│
+├── bin/                         # Semester 1 (CLI) Source
+│   └── main.dart                # CLI Main logic and Entry point
+│
+├── lib/                         # Semester 2 (Flutter) Source
+│   └── main.dart                # Flutter Application Entry point
+│
+├── test/                        # Unit and Widget tests
+│
+├── inventory.json               # Semester 1 Local Database
+├── pubspec.yaml                 # Flutter Dependencies and Metadata
+├── README.md                    # Combined Project Documentation
+└── .gitignore                   # Files excluded from version control
