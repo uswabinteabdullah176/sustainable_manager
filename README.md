@@ -1,2 +1,2 @@
 # sustainable_manager
-Flutter app for tracking daily activities and reducing your carbon footprint, with charts, goals, and PDF reports.
+Sustainable Manager is a Flutter-based sustainability tracking app that helps users monitor and reduce their carbon footprint. Users can log daily activities, categorize emissions by type (transport, food, energy), view analytics through charts, set sustainability goals, and receive threshold alerts. The app supports local data storage, light/dark mode, and PDF report generation, and runs across Android, Windows, Linux, macOS, and Web.
